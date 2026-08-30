@@ -1,11 +1,10 @@
 <div align="center">
 
-<!-- Animated typing header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F72585&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Huzaifa+%F0%9F%91%8B;Co-Founder+%40+Devnexes+Digital+Solutions;Building+AI-Powered+Products;Python+%7C+FastAPI+%7C+React+%7C+Computer+Vision" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=170&section=header&text=Huzaifa%20Ali&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Co-Founder%20%40%20Devnexes%20Digital%20Solutions&descAlignY=62&descSize=18" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=180&section=header&text=Welcome%20To%20My%20Universe&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=F72585&center=true&vCenter=true&width=650&lines=Backend+%26+AI+Engineer;Python+%7C+FastAPI+%7C+React+%7C+Computer+Vision;Building+production+software+at+Devnexes" alt="Typing SVG" />
 
 </div>
 
@@ -15,23 +14,27 @@
 <tr>
 <td width="60%" valign="top">
 
-### 🚀 About Me
+### About Me
 
-I'm a **BSCS student** and **Co-Founder of [Devnexes Digital Solutions](#)** — a two-person software studio building full-stack and AI-powered products from Lahore, Pakistan 🇵🇰.
-
-I specialize in turning ideas into shipped products: **6+ production-grade applications** built across computer vision, LLM integrations, and automation pipelines.
+BSCS student and Co-Founder of **Devnexes Digital Solutions**, a two-person software studio based in Lahore, Pakistan. I build full-stack and AI-powered products end to end — from backend architecture to shipped, production-ready systems.
 
 - 🔭 Currently building an **ERP** and a **video-processing product line** at Devnexes
-- 🧠 Deep into **Computer Vision** (OpenCV, YOLOv8) and **LLM integrations** (Claude API, Groq/LLaMA)
-- ⚙️ Core infra pattern: **FastAPI + Celery/Redis + PostgreSQL**
-- 📈 Actively exploring **micro-SaaS**, agency services, and build-in-public
-- 💬 Ask me about **AI agents, backend architecture, or scraping pipelines**
+- 🧠 Working with **Computer Vision** (OpenCV, YOLOv8) and **LLM integrations** (Claude API, Groq/LLaMA)
+- ⚙️ Go-to infrastructure: **FastAPI + Celery/Redis + PostgreSQL**
+- 📈 6+ production-grade applications shipped to date
 
 </td>
 <td width="40%" valign="top">
 
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
+
+```
+Applications shipped   6+
+Core stack             FastAPI · React
+Focus                  AI & Automation
+Based in               Lahore, PK
+```
+
 </div>
 
 </td>
@@ -40,7 +43,7 @@ I specialize in turning ideas into shipped products: **6+ production-grade appli
 
 <br/>
 
-## 🛠️ Tech Arsenal
+## Tech Stack
 
 <div align="center">
 
@@ -67,7 +70,7 @@ I specialize in turning ideas into shipped products: **6+ production-grade appli
 
 <br/>
 
-## ⚡ Featured Builds
+## Featured Builds
 
 <div align="center">
 
@@ -102,7 +105,7 @@ I specialize in turning ideas into shipped products: **6+ production-grade appli
 
 <br/>
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -121,17 +124,42 @@ I specialize in turning ideas into shipped products: **6+ production-grade appli
 
 <br/>
 
-## 🤝 Let's Connect
+## 📬 Contact
 
 <div align="center">
 
-<a href="mailto:huzaifasafdar310@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/huzaifaali"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/huzaifasafdar310"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<table>
+<tr>
+<td align="center" width="25%">
+<a href="https://huzaifasafdar310-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /><br/>
+<sub>huzaifasafdar310-portfolio.vercel.app</sub>
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://www.linkedin.com/in/huzaifaali-">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /><br/>
+<sub>in/huzaifaali-</sub>
+</a>
+</td>
+<td align="center" width="25%">
+<a href="https://github.com/huzaifasafdar310">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /><br/>
+<sub>@huzaifasafdar310</sub>
+</a>
+</td>
+<td align="center" width="25%">
+<a href="mailto:huzaifasafdar310@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /><br/>
+<sub>huzaifasafdar310@gmail.com</sub>
+</a>
+</td>
+</tr>
+</table>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=huzaifasafdar310&style=for-the-badge&color=blueviolet" />
+<img src="https://komarev.com/ghpvc/?username=huzaifasafdar310&style=for-the-badge&color=302B63&label=Profile+Views" />
 
 </div>
 
